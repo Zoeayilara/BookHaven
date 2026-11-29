@@ -70,6 +70,7 @@ const books: Book[] = [
     isbn: "978-9786736921",
     purchaseLinks: [
       { name: "Amazon", url: "https://a.co/d/05RBxsVK" },
+      { name: "Selar", url: "https://selar.com/2k7540g098" },
       { name: "Contact Author", url: "#contact" }
     ]
   },
