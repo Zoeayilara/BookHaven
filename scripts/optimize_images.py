@@ -27,6 +27,7 @@ TARGETS = [
     ("IMG-20210516-WA0000.jpg", (400, 800)),
     ("REV_FRANCIS_BOOK1.jpg", (400, 800)),
     ("QUEST_KNOWLEDGE.jpg", (400, 800)),
+    ("DREAMS_INTERPRETATIONS.jpg", (400, 800)),
     ("EBGOGUN4857.jpg", (400, 800)),
     ("generated_images/Cozy_reading_scene_hero.jpg", (640, 1024, 1408)),
 ]

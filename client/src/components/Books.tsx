@@ -23,6 +23,7 @@ import img20210516 from "@assets/IMG-20210516-WA0002.jpg";
 import img20210516wa0000 from "@assets/IMG-20210516-WA0000.jpg";
 import revFrancisBook from "@assets/REV_FRANCIS_BOOK1.jpg";
 import questKnowledge from "@assets/QUEST_KNOWLEDGE.jpg";
+import dreamsInterpretations from "@assets/DREAMS_INTERPRETATIONS.jpg";
 
 type Book = {
   id: number;
@@ -42,6 +43,36 @@ type Book = {
 };
 
 const books: Book[] = [
+  {
+    id: 12,
+    title: "Dreams And Interpretations",
+    subtitle: "Discover the Meaning, Find the Direction, Live with Purpose",
+    genre: "Parenting & Dreams",
+    image: dreamsInterpretations,
+    imageBase: "DREAMS_INTERPRETATIONS",
+    description: "A Bible-based guide to understanding how God speaks through dreams. Learn to tell apart divine, soulish, and demonic dreams and to recognise the three channels they come through.",
+    fullDescription: "Dreams and Interpretations is a Bible-based guide to understanding how God speaks through dreams. It teaches readers to tell apart the three sources of dreams (divine, soulish, and demonic) and to recognise the \"three channels\" they come through. Drawing on Scripture, such as the dreams of Peter, Abimelech, and Daniel, and on real-life testimonies, the book covers:",
+    keyPoints: [
+      "Godly dreams: dreams of correction, prophetic destiny dreams, and scriptural dreams",
+      "Interpretation: why it belongs to God, and how to read the symbolic \"language\" of dreams",
+      "Common dream symbols: a practical reference to the meanings of everyday images such as dogs, houses, water, snakes, colours, and numbers",
+      "Spiritual response: how to deactivate evil dreams and cultivate a desire for divine revelation"
+    ],
+    topics: [
+      "The Three Sources of Dreams",
+      "The Three Channels of Dreams",
+      "Godly Dreams",
+      "Dream Interpretation",
+      "Common Dream Symbols",
+      "Deactivating Evil Dreams"
+    ],
+    publicationYear: "",
+    isbn: "978-9786736921",
+    purchaseLinks: [
+      { name: "Amazon", url: "https://a.co/d/05RBxsVK" },
+      { name: "Contact Author", url: "#contact" }
+    ]
+  },
   {
     id: 1, 
     title: "What Is Prophecy",
